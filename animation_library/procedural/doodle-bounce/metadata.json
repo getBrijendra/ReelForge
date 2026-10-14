@@ -1,0 +1,12 @@
+{
+  "id": "doodle/bounce",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "bounce",
+  "parameters": {
+    "stagger_seconds": 0.13,
+    "entrance_seconds": 0.55
+  },
+  "description": "Overshoots each item slightly before it settles."
+}

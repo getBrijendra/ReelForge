@@ -1,0 +1,12 @@
+{
+  "id": "doodle/flip",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "flip",
+  "parameters": {
+    "stagger_seconds": 0.11,
+    "entrance_seconds": 0.55
+  },
+  "description": "Flips each item up like a card turning over - crisp and mechanical."
+}

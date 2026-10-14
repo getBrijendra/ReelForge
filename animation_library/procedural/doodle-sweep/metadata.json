@@ -1,0 +1,12 @@
+{
+  "id": "doodle/sweep",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "sweep",
+  "parameters": {
+    "stagger_seconds": 0.1,
+    "entrance_seconds": 0.45
+  },
+  "description": "Slides each item in from the left, in reading order."
+}

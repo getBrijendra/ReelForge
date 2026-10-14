@@ -1,0 +1,18 @@
+[
+  {"kind": "rule", "text": "One teaching only - never combine two teachings in one episode."},
+  {"kind": "rule", "text": "Land the parallel in a software engineer's actual day: standup, PR review, on-call, Slack, appraisal, layoff news, LinkedIn, a sprint deadline, a 2 AM thought."},
+  {"kind": "rule", "text": "The action at the end must be doable tomorrow at work in under five minutes and must not require quitting, meditating for an hour, or talking to HR."},
+  {"kind": "rule", "text": "Name the teaching once, in plain words, after the scene - never open with a definition."},
+  {"kind": "rule", "text": "Every paragraph is one spoken beat; a single word may be a paragraph when it is a pause."},
+  {"kind": "rule", "text": "The final lines echo the opening so a replay feels continuous; then the closing line."},
+  {"kind": "avoid", "text": "Greetings, 'welcome back', 'आज हम बात करेंगे', 'friends', 'guys'."},
+  {"kind": "avoid", "text": "Preaching, moralising, or telling the viewer they are wrong to feel what they feel."},
+  {"kind": "avoid", "text": "Religious ritual, temples, chanting, rebirth or karma-as-punishment; the Buddha here is a teacher of the mind, not a deity."},
+  {"kind": "avoid", "text": "Invented statistics, studies, surveys, company names, or quotes; anything real comes only from verified facts."},
+  {"kind": "avoid", "text": "Generic motivation ('you can do it', 'believe in yourself') and productivity-guru tone."},
+  {"kind": "avoid", "text": "Naming any real employer, manager or colleague; people are named only by role."},
+  {"kind": "avoid", "text": "Medical claims about sleep, anxiety or depression; if someone cannot sleep for weeks, say a doctor is the right person, once, without drama."},
+  {"kind": "style", "text": "Sentences of 3-12 words. English tech words in Latin letters inside Devanagari sentences, exactly as engineers speak."},
+  {"kind": "style", "text": "A 'लेकिन', a question, or a reveal every 40-60 words - the re-hook."},
+  {"kind": "style", "text": "Warm, direct, slightly amused; a senior who has been there, not a monk and not a coach."}
+]

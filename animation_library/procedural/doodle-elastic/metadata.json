@@ -1,0 +1,12 @@
+{
+  "id": "doodle/elastic",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "elastic",
+  "parameters": {
+    "stagger_seconds": 0.12,
+    "entrance_seconds": 0.9
+  },
+  "description": "Springs each item in with an elastic overshoot - a punchline with give."
+}

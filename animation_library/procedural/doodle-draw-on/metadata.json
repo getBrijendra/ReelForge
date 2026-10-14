@@ -1,0 +1,12 @@
+{
+  "id": "doodle/draw-on",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "draw-on",
+  "parameters": {
+    "stagger_seconds": 0.12,
+    "entrance_seconds": 0.75
+  },
+  "description": "Inks each item stroke by stroke, the way it was drawn."
+}

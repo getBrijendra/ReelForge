@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "series": "Buddha Lastmile",
+    "episode": 2,
+    "title": "दुक्ख: हिलता हुआ पहिया",
+    "language": "hi"
+  },
+
+  "defaults": {
+    "dimension_image": { "width": 1080, "height": 1920, "aspect_ratio": "9:16" },
+    "style_suffix": "cinematic minimalism, muted palette, single light source, heavy negative space, film grain, shallow depth of field",
+    "negative_prompt": "text, letters, watermark, logo, flags, real people, blood, explosions, cartoon, oversaturated, cluttered"
+  },
+
+  "shots": [
+    {
+      "id": "01",
+      "timecode": "00:00-00:08",
+      "script_line": "ढाई हज़ार साल पहले एक आदमी ने कहा था — दुनिया का सारा दर्द एक टूटी हुई चीज़ से आता है।",
+      "prompt": "Extreme close-up of an ancient wooden cart wheel against a stone wall, iron hub visibly off-centre and worn, warm dusty morning light, deep charcoal background, empty space above",
+      "text_safe_zone": "top",
+      "text_content_on_image": [
+        { "type": "hook", "text": "दुनिया का सारा दर्द एक टूटी हुई चीज़ से आता है", "position": "top", "size": "lg" }
+      ],
+      "dimension_image": { "width": 1080, "height": 1920, "aspect_ratio": "9:16" }
+    },
+
+    {
+      "id": "02",
+      "timecode": "00:26-00:36",
+      "script_line": "रडार पर एक बिंदु दिखता है। कप्तान के सामने सात मिनट हैं।",
+      "prompt": "Extreme macro of a vintage circular radar display in a dark room, pale green sweep line, one small bright blip near the edge, scratched curved glass, green glow as the only light, everything else pure black",
+      "text_safe_zone": "bottom",
+      "text_content_on_image": [
+        { "type": "keyword", "text": "सात मिनट", "position": "bottom", "size": "xl" },
+        { "type": "line", "text": "एक बिंदु। पास आ रहा है।", "position": "bottom", "size": "sm" }
+      ],
+      "dimension_image": { "width": 1080, "height": 1920, "aspect_ratio": "9:16" }
+    },
+
+    {
+      "id": "03",
+      "timecode": "01:28-01:40",
+      "script_line": "दुक्ख का असली मतलब है — पहिये का धुरा जो अपनी जगह ठीक से नहीं बैठा।",
+      "prompt": "Macro close-up of a wooden wheel's iron axle hub sitting off-centre in its socket, metal scarred from uneven friction, fine dust falling, warm amber rim light, deep black background",
+      "text_safe_zone": "right",
+      "text_content_on_image": [
+        { "type": "keyword", "text": "दुक्ख", "position": "right", "size": "xl" },
+        { "type": "quote", "text": "दुख त्रासदी नहीं है। दुख घर्षण है।", "position": "right", "size": "lg" }
+      ],
+      "dimension_image": { "width": 1080, "height": 1920, "aspect_ratio": "9:16" }
+    },
+
+    {
+      "id": "04",
+      "shot_type": "thumbnail",
+      "timecode": null,
+      "script_line": null,
+      "prompt": "Split composition, top half a pale sky with a small distant airliner, bottom half a dark scarred off-centre wooden wheel hub in shadow, high contrast, poster look, empty space on the left",
+      "text_safe_zone": "left",
+      "text_content_on_image": [
+        { "type": "title", "text": "दुक्ख", "position": "left", "size": "xl" }
+      ],
+      "dimension_image": { "width": 1080, "height": 1920, "aspect_ratio": "9:16" }
+    }
+  ],
+  "publishing": {
+    "youtube": {
+      "title": "दुक्ख: हिलता हुआ पहिया | Buddha Lastmile Ep. 2",
+      "description": "दुक्ख का असली मतलब है — पहिये का धुरा जो अपनी जगह ठीक से नहीं बैठा।\n\nBuddha Lastmile is a series of short films that explore the timeless wisdom of the Buddha in the context of modern life. Each episode is a visual meditation on a single concept, designed to provoke thought and reflection.\n\nSubscribe for more episodes: https://www.youtube.com/@TechyHutDocs\n\n#BuddhaLastmile #Dukkha #ShortFilm #Philosophy #Wisdom",
+      "tags": ["#BuddhaLastmile", "#Dukkha", "#ShortFilm", "#Philosophy", "#Wisdom"]
+    }
+  }
+}

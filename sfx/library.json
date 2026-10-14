@@ -1,0 +1,439 @@
+{
+  "files": {
+    "ambient_rain/synth_01.wav": {
+      "kind": "ambient_rain",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 5.26
+    },
+    "ambient_rain/synth_02.wav": {
+      "kind": "ambient_rain",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 6.95
+    },
+    "ambient_room/synth_01.wav": {
+      "kind": "ambient_room",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 5.39
+    },
+    "ambient_room/synth_02.wav": {
+      "kind": "ambient_room",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 4.33
+    },
+    "ambient_sparkle/synth_01.wav": {
+      "kind": "ambient_sparkle",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 2.38
+    },
+    "ambient_sparkle/synth_02.wav": {
+      "kind": "ambient_sparkle",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 3.56
+    },
+    "ambient_storm/synth_01.wav": {
+      "kind": "ambient_storm",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 1.11
+    },
+    "ambient_storm/synth_02.wav": {
+      "kind": "ambient_storm",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 4.22
+    },
+    "ambient_wind/synth_01.wav": {
+      "kind": "ambient_wind",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 1.89
+    },
+    "ambient_wind/synth_02.wav": {
+      "kind": "ambient_wind",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 8.0,
+      "peak_at": 1.34
+    },
+    "click/synth_01.wav": {
+      "kind": "click",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.035,
+      "peak_at": 0.0
+    },
+    "click/synth_02.wav": {
+      "kind": "click",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.035,
+      "peak_at": 0.0
+    },
+    "click/synth_03.wav": {
+      "kind": "click",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.035,
+      "peak_at": 0.0
+    },
+    "click/synth_04.wav": {
+      "kind": "click",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.035,
+      "peak_at": 0.0
+    },
+    "door/synth_01.wav": {
+      "kind": "door",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.01
+    },
+    "door/synth_02.wav": {
+      "kind": "door",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.0
+    },
+    "door/synth_03.wav": {
+      "kind": "door",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.0
+    },
+    "door/synth_04.wav": {
+      "kind": "door",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.03
+    },
+    "heartbeat/synth_01.wav": {
+      "kind": "heartbeat",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.01
+    },
+    "heartbeat/synth_02.wav": {
+      "kind": "heartbeat",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.01
+    },
+    "heartbeat/synth_03.wav": {
+      "kind": "heartbeat",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.01
+    },
+    "heartbeat/synth_04.wav": {
+      "kind": "heartbeat",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.01
+    },
+    "impact/synth_01.wav": {
+      "kind": "impact",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.9,
+      "peak_at": 0.02
+    },
+    "impact/synth_02.wav": {
+      "kind": "impact",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.9,
+      "peak_at": 0.02
+    },
+    "impact/synth_03.wav": {
+      "kind": "impact",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.9,
+      "peak_at": 0.03
+    },
+    "impact/synth_04.wav": {
+      "kind": "impact",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.9,
+      "peak_at": 0.0
+    },
+    "pop/synth_01.wav": {
+      "kind": "pop",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.14,
+      "peak_at": 0.0
+    },
+    "pop/synth_02.wav": {
+      "kind": "pop",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.14,
+      "peak_at": 0.0
+    },
+    "pop/synth_03.wav": {
+      "kind": "pop",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.14,
+      "peak_at": 0.0
+    },
+    "pop/synth_04.wav": {
+      "kind": "pop",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.14,
+      "peak_at": 0.0
+    },
+    "riser/synth_01.wav": {
+      "kind": "riser",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.526,
+      "peak_at": 1.49
+    },
+    "riser/synth_02.wav": {
+      "kind": "riser",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.632,
+      "peak_at": 1.58
+    },
+    "riser/synth_03.wav": {
+      "kind": "riser",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.434,
+      "peak_at": 1.39
+    },
+    "riser/synth_04.wav": {
+      "kind": "riser",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.409,
+      "peak_at": 1.36
+    },
+    "shimmer/synth_01.wav": {
+      "kind": "shimmer",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.2,
+      "peak_at": 0.19
+    },
+    "shimmer/synth_02.wav": {
+      "kind": "shimmer",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.2,
+      "peak_at": 0.19
+    },
+    "shimmer/synth_03.wav": {
+      "kind": "shimmer",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.2,
+      "peak_at": 0.19
+    },
+    "shimmer/synth_04.wav": {
+      "kind": "shimmer",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.2,
+      "peak_at": 0.04
+    },
+    "sparkle/synth_01.wav": {
+      "kind": "sparkle",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.2
+    },
+    "sparkle/synth_02.wav": {
+      "kind": "sparkle",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.13
+    },
+    "sparkle/synth_03.wav": {
+      "kind": "sparkle",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.04
+    },
+    "sparkle/synth_04.wav": {
+      "kind": "sparkle",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.7,
+      "peak_at": 0.05
+    },
+    "swish/synth_01.wav": {
+      "kind": "swish",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.376,
+      "peak_at": 0.22
+    },
+    "swish/synth_02.wav": {
+      "kind": "swish",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.41,
+      "peak_at": 0.22
+    },
+    "swish/synth_03.wav": {
+      "kind": "swish",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.439,
+      "peak_at": 0.25
+    },
+    "swish/synth_04.wav": {
+      "kind": "swish",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.455,
+      "peak_at": 0.29
+    },
+    "thunder/synth_01.wav": {
+      "kind": "thunder",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 2.932,
+      "peak_at": 0.61
+    },
+    "thunder/synth_02.wav": {
+      "kind": "thunder",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 3.392,
+      "peak_at": 0.46
+    },
+    "thunder/synth_03.wav": {
+      "kind": "thunder",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 2.821,
+      "peak_at": 0.39
+    },
+    "thunder/synth_04.wav": {
+      "kind": "thunder",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 3.434,
+      "peak_at": 1.36
+    },
+    "tick/synth_01.wav": {
+      "kind": "tick",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.0
+    },
+    "tick/synth_02.wav": {
+      "kind": "tick",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.0
+    },
+    "tick/synth_03.wav": {
+      "kind": "tick",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.0
+    },
+    "tick/synth_04.wav": {
+      "kind": "tick",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.0,
+      "peak_at": 0.0
+    },
+    "typing/synth_01.wav": {
+      "kind": "typing",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.449,
+      "peak_at": 0.95
+    },
+    "typing/synth_02.wav": {
+      "kind": "typing",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.437,
+      "peak_at": 0.05
+    },
+    "typing/synth_03.wav": {
+      "kind": "typing",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.396,
+      "peak_at": 0.02
+    },
+    "typing/synth_04.wav": {
+      "kind": "typing",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 1.537,
+      "peak_at": 1.42
+    },
+    "whoosh/synth_01.wav": {
+      "kind": "whoosh",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.889,
+      "peak_at": 0.48
+    },
+    "whoosh/synth_02.wav": {
+      "kind": "whoosh",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.749,
+      "peak_at": 0.44
+    },
+    "whoosh/synth_03.wav": {
+      "kind": "whoosh",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.93,
+      "peak_at": 0.48
+    },
+    "whoosh/synth_04.wav": {
+      "kind": "whoosh",
+      "source": "synth v1",
+      "license": "self-made",
+      "seconds": 0.901,
+      "peak_at": 0.46
+    }
+  },
+  "synth_version": 1
+}

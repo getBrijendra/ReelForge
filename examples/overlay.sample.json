@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "beats": [
+    {
+      "text": "40% cheaper",
+      "at": 2.0, "out": 5.0,
+      "anim": "chars-pop", "exit": "blur",
+      "x": 0.5, "y": 0.22, "size": 0.075, "caps": true
+    },
+    {
+      "text": "no vendor lock-in",
+      "at": 6.5, "out": 10.0,
+      "anim": "words-rise", "exit": "fade",
+      "x": 0.5, "y": 0.78, "scrim": "soft"
+    },
+    {
+      "text": "ship it on Friday",
+      "at": 13.0, "out": 17.0,
+      "anim": "mask-up", "exit": "sweep",
+      "x": 0.5, "y": 0.24, "size": 0.062
+    }
+  ],
+  "cutaways": [],
+  "chrome": null
+}

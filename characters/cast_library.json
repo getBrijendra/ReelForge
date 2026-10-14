@@ -1,0 +1,159 @@
+{
+  "_about": "Reusable rigged-character presets for render/character.mjs. A channel lists the ones it uses under \"cast\" in channels/<channel>/settings.json (or the channel_settings table); the planner then writes {\"kind\":\"character\",\"cast\":\"<id>\",\"pose\":...} and cast.py fills in the look. Fields under \"look\" are the character item's own fields: build outfit hair beard accessories glasses variant palette. \"poses\" are the poses that suit the person, listed for the planner.",
+  "cast": {
+    "buddha": {
+      "label": "The Buddha",
+      "description": "the Buddha himself: calm, seated or standing, saffron robe, halo, blessing hand",
+      "look": {"build": "monk", "outfit": "robe", "hair": "ushnisha", "accessories": ["urna", "halo"],
+               "palette": {"skin": "tan", "hair": "#2c3a5e"}},
+      "poses": ["meditate", "blessing-seated", "blessing", "namaste", "explain", "offer"]
+    },
+    "monk": {
+      "label": "Monk",
+      "description": "a shaven-headed monk in a maroon robe, kind and unhurried",
+      "look": {"build": "monk", "outfit": "robe", "hair": "shaved", "variant": 1, "accessories": ["beads"],
+               "palette": {"skin": "medium"}},
+      "poses": ["meditate", "namaste", "offer", "explain", "stand"]
+    },
+    "young_monk": {
+      "label": "Young monk",
+      "description": "a novice boy monk in a saffron robe, curious",
+      "look": {"build": "child", "outfit": "robe", "hair": "shaved", "palette": {"skin": "tan"}},
+      "poses": ["namaste", "think", "meditate", "cheer"]
+    },
+    "sage": {
+      "label": "Sage",
+      "description": "an old rishi with a long white beard, topknot, tilak and prayer beads",
+      "look": {"build": "elder", "outfit": "kurta", "hair": "topknot", "beard": "long", "glasses": false,
+               "variant": 0, "accessories": ["tilak", "beads"],
+               "palette": {"skin": "tan", "hair": "#e8e8e8", "top": "#e8892b", "pants": "#e8892b"}},
+      "poses": ["blessing", "meditate", "explain", "point-up"]
+    },
+    "engineer_man": {
+      "label": "Software engineer (man)",
+      "description": "a mid-career Indian software engineer in a casual shirt with an office ID badge",
+      "look": {"build": "man", "outfit": "shirt", "hair": "side-part", "beard": "stubble", "variant": 1,
+               "accessories": ["badge"], "palette": {"skin": "medium", "hair": "#2b2420"}},
+      "poses": ["typing", "facepalm", "tired", "sip", "explain", "think", "pain-head", "cheer"]
+    },
+    "engineer_woman": {
+      "label": "Software engineer (woman)",
+      "description": "a software engineer in a t-shirt and ponytail with an office ID badge",
+      "look": {"build": "woman", "outfit": "tshirt", "hair": "ponytail", "variant": 0,
+               "accessories": ["badge", "earrings"], "palette": {"skin": "medium", "hair": "#2b2420"}},
+      "poses": ["typing", "facepalm", "tired", "sip", "explain", "think", "cheer"]
+    },
+    "junior_dev": {
+      "label": "Junior developer",
+      "description": "a fresher developer in a hoodie, curly hair, eager and a little anxious",
+      "look": {"build": "teen", "outfit": "hoodie", "hair": "curly", "variant": 3,
+               "accessories": ["badge"], "palette": {"skin": "tan", "hair": "#1f1a17"}},
+      "poses": ["typing", "shrug", "think", "cheer", "facepalm"]
+    },
+    "manager": {
+      "label": "Manager",
+      "description": "an engineering manager in a navy suit and glasses, holding a clipboard",
+      "look": {"build": "man", "outfit": "suit", "hair": "short", "beard": "moustache", "variant": 1,
+               "glasses": true, "palette": {"skin": "medium", "hair": "#3a3a40"}},
+      "poses": ["arms-crossed", "point-side", "present", "explain", "hands-on-hips", "phone-call"]
+    },
+    "manager_woman": {
+      "label": "Manager (woman)",
+      "description": "a senior manager in a blazer, bob haircut, confident",
+      "look": {"build": "woman", "outfit": "blazer", "hair": "bob", "variant": 0,
+               "accessories": ["earrings"], "palette": {"skin": "light", "hair": "#2b2420"}},
+      "poses": ["present", "explain", "arms-crossed", "pointer", "phone-call"]
+    },
+    "founder": {
+      "label": "Startup founder",
+      "description": "a startup founder in a blazer over a tee, stubble, on the phone",
+      "look": {"build": "man", "outfit": "blazer", "hair": "spiky", "beard": "stubble", "variant": 1,
+               "palette": {"skin": "light", "hair": "#2b2420"}},
+      "poses": ["present", "phone-call", "cheer", "point-up", "hands-on-hips"]
+    },
+    "hr_woman": {
+      "label": "HR partner",
+      "description": "an HR partner in a kurta with a bun and bindi, badge on",
+      "look": {"build": "woman", "outfit": "kurta", "hair": "bun", "variant": 2,
+               "accessories": ["bindi", "badge", "earrings"], "palette": {"skin": "medium", "hair": "#2b2420"}},
+      "poses": ["explain", "present", "namaste", "read", "think"]
+    },
+    "office_man": {
+      "label": "Office worker (man)",
+      "description": "an everyday office goer in a formal shirt and tie, carrying a briefcase",
+      "look": {"build": "man", "outfit": "formal", "hair": "short", "variant": 0,
+               "palette": {"skin": "medium", "hair": "#2b2420"}},
+      "poses": ["carry", "phone-call", "tired", "sip", "typing", "stand"]
+    },
+    "office_woman": {
+      "label": "Office worker (woman)",
+      "description": "an everyday office goer in a saree, with a phone",
+      "look": {"build": "woman", "outfit": "saree", "hair": "long", "variant": 1,
+               "accessories": ["bindi", "earrings"], "palette": {"skin": "medium", "hair": "#1f1a17"}},
+      "poses": ["phone-call", "carry", "tired", "typing", "explain"]
+    },
+    "support_agent": {
+      "label": "Support agent",
+      "description": "a call-centre or on-call support agent with a headset",
+      "look": {"build": "woman", "outfit": "tshirt", "hair": "ponytail", "variant": 3,
+               "accessories": ["headset", "badge"], "palette": {"skin": "tan", "hair": "#1f1a17"}},
+      "poses": ["typing", "explain", "tired", "facepalm"]
+    },
+    "doctor": {
+      "label": "Doctor",
+      "description": "a doctor in a lab coat with glasses",
+      "look": {"build": "man", "outfit": "labcoat", "hair": "side-part", "glasses": true, "variant": 0,
+               "palette": {"skin": "medium", "hair": "#3a3a40"}},
+      "poses": ["explain", "point-side", "pointer", "read", "arms-crossed"]
+    },
+    "teacher": {
+      "label": "Teacher",
+      "description": "a schoolteacher in a sweater with a bob and a pointer",
+      "look": {"build": "woman", "outfit": "sweater", "hair": "bob", "glasses": true, "variant": 1,
+               "palette": {"skin": "medium", "hair": "#2b2420"}},
+      "poses": ["pointer", "explain", "point-up", "read"]
+    },
+    "student": {
+      "label": "Student",
+      "description": "a college student in a t-shirt with spiky hair and a book",
+      "look": {"build": "teen", "outfit": "tshirt", "hair": "spiky", "variant": 1,
+               "palette": {"skin": "medium", "hair": "#1f1a17"}},
+      "poses": ["read", "think", "shrug", "cheer", "tired"]
+    },
+    "father": {
+      "label": "Father",
+      "description": "a middle-aged father in a kurta with a moustache",
+      "look": {"build": "man", "outfit": "kurta", "hair": "short", "beard": "moustache", "variant": 1,
+               "palette": {"skin": "tan", "hair": "#2b2420"}},
+      "poses": ["explain", "hands-on-hips", "read", "phone-call"]
+    },
+    "mother": {
+      "label": "Mother",
+      "description": "a mother in a saree with a bun and bindi",
+      "look": {"build": "woman", "outfit": "saree", "hair": "bun", "variant": 0,
+               "accessories": ["bindi", "earrings"], "palette": {"skin": "medium", "hair": "#1f1a17"}},
+      "poses": ["explain", "namaste", "think", "hands-on-hips"]
+    },
+    "grandfather": {
+      "label": "Grandfather",
+      "description": "a grandfather in a kurta, bald with glasses",
+      "look": {"build": "elder", "outfit": "kurta", "hair": "bald", "beard": "moustache",
+               "palette": {"skin": "tan"}},
+      "poses": ["blessing", "read", "explain", "namaste"]
+    },
+    "grandmother": {
+      "label": "Grandmother",
+      "description": "a grandmother in a saree, grey bun, glasses",
+      "look": {"build": "elder-woman", "outfit": "saree", "hair": "bun", "variant": 2,
+               "accessories": ["bindi"], "palette": {"skin": "medium"}},
+      "poses": ["blessing", "namaste", "explain", "read"]
+    },
+    "kid": {
+      "label": "Child",
+      "description": "a school kid in a hoodie",
+      "look": {"build": "child", "outfit": "hoodie", "hair": "short", "variant": 0,
+               "palette": {"skin": "medium", "hair": "#1f1a17"}},
+      "poses": ["cheer", "think", "wave", "shrug"]
+    }
+  }
+}

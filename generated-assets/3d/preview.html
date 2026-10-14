@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D asset library</title>
+<!-- Serve ReelForge/ as the web root (python -m http.server 8000) and open
+     http://localhost:8000/generated-assets/3d/preview.html?asset=laptop -->
+<script type="importmap">
+{ "imports": {
+  "three": "../../render/node_modules/three/build/three.module.js",
+  "three/addons/": "../../render/node_modules/three/examples/jsm/",
+  "cannon-es": "../../render/node_modules/cannon-es/dist/cannon-es.js",
+  "@assets/": "./"
+} }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; background: #10141b; color: #d7dde6; font: 14px "Segoe UI", sans-serif; }
+  body { display: grid; grid-template-columns: 280px 1fr; }
+  aside { overflow: auto; border-right: 1px solid #222a36; padding: 12px; }
+  aside h1 { font-size: 15px; margin: 4px 0 12px; }
+  aside a { display: block; padding: 8px 10px; margin-bottom: 4px; border-radius: 6px; color: inherit; text-decoration: none; }
+  aside a:hover, aside a.on { background: #1c2430; }
+  aside small { display: block; color: #8491a3; }
+  main { position: relative; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #info { position: absolute; left: 12px; bottom: 12px; right: 12px; color: #aeb8c6; font-size: 13px; pointer-events: none; }
+  body.shot { display: block; }
+  body.shot main { height: 100%; }
+  body.shot aside, body.shot #info { display: none; }
+</style>
+</head>
+<body>
+<aside><h1>generated-assets/3d</h1><nav id="list"></nav></aside>
+<main><canvas id="view"></canvas><div id="info"></div></main>
+<script type="module" src="preview.js"></script>
+</body>
+</html>

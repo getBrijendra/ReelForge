@@ -1,0 +1,55 @@
+{
+  "series": "Buddha Lastmile",
+  "language": "hi",
+
+  "video_type": "shorts",
+  "video_type_presets": {
+    "shorts": { "duration_seconds": 120, "word_limit": 330 },
+    "full_length": { "duration_seconds": 600, "word_limit": 1600 }
+  },
+  "word_limit": "330",
+
+  "topic_details": {
+    "title": "Dukkha isn't 'life is sad'",
+    "teaching": "Buddha's word for suffering literally means a wobbly wheel hub — friction, not tragedy.",
+    "core_message": "Most of your pain is the gap between what is and what you expected to see.",
+    "takeaway_action": "Once a day, before reacting, ask: is this really here, or am I seeing what I expected?"
+  },
+
+  "theme_details": {
+    "anchor": "US–Iran conflict",
+    "based_on_real_event": true,
+    "story_focus": "one specific incident, told through one person's decision",
+    "tone": "solemn, restrained, storyteller",
+    "open_style": "hint at the teaching subtly, name it only after the story",
+    "avoid": [
+      "taking sides between countries",
+      "long lists of years and facts",
+      "graphic violence"
+    ]
+  },
+
+  "inspirations": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Iran_Air_Flight_655",
+      "use_for": "the incident itself — sequence of events, human detail"
+    },
+    {
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn36/sn36.006.than.html",
+      "use_for": "the canonical source of the teaching"
+    }
+  ],
+
+  "output": {
+    "format": "narration_only",
+    "script_language": "hindi",
+    "script_style": "spoken Hindi, short sentences, no headings, no timestamps",
+    "closing_line": "बुद्ध लास्टमाइल।"
+  },
+
+  "constraints": [
+    "One concept only — never combine two teachings.",
+    "Verify any current-events claim before using it; skip it if unverified.",
+    "Land the personal parallel in everyday Indian life — home, office, family."
+  ]
+}

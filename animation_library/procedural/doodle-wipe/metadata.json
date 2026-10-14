@@ -1,0 +1,12 @@
+{
+  "id": "doodle/wipe",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "wipe",
+  "parameters": {
+    "stagger_seconds": 0.12,
+    "entrance_seconds": 0.5
+  },
+  "description": "Reveals each item left to right behind a moving edge - clean and editorial."
+}

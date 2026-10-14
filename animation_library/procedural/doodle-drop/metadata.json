@@ -1,0 +1,12 @@
+{
+  "id": "doodle/drop",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "drop",
+  "parameters": {
+    "stagger_seconds": 0.14,
+    "entrance_seconds": 0.8
+  },
+  "description": "Drops each item from above and lets it bounce to rest - weight and gravity."
+}

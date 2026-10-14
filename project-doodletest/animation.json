@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "theme": "paper",
+  "aspect": "9:16",
+  "fps": 30,
+  "brand": "animation library",
+  "scenes": [
+    {
+      "id": "01",
+      "seconds": 3.0,
+      "title": "Start with one small step",
+      "subtitle": "Momentum begins when you move.",
+      "entrance": "doodle/draw-on",
+      "motion": "settle",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.84,
+          "w": 0.84,
+          "color": "line"
+        },
+        {
+          "kind": "prop",
+          "x": 0.28,
+          "y": 0.64,
+          "scale": 0.9,
+          "name": "stairs",
+          "fill": "hatch",
+          "color": "primary"
+        },
+        {
+          "kind": "figure",
+          "x": 0.66,
+          "y": 0.58,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "smile",
+          "color": "ink"
+        },
+        {
+          "kind": "arrow",
+          "from": [
+            0.46,
+            0.6
+          ],
+          "to": [
+            0.57,
+            0.51
+          ],
+          "curve": -0.14,
+          "color": "accent"
+        }
+      ],
+      "lottie": {
+        "asset": "lottie/arrow-nudge",
+        "x": 0.78,
+        "y": 0.3,
+        "size": 0.16,
+        "color": "accent"
+      },
+      "title_animation": "words-rise",
+      "beats": [
+        {
+          "at": 0.7,
+          "item": 1,
+          "effect": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "seconds": 3.2,
+      "title": "Notice the useful idea",
+      "subtitle": "Give it room to become action.",
+      "entrance": "doodle/pop-in",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.84,
+          "w": 0.82,
+          "color": "line"
+        },
+        {
+          "kind": "figure",
+          "x": 0.36,
+          "y": 0.6,
+          "scale": 0.9,
+          "pose": "think",
+          "face": "curious",
+          "color": "ink"
+        },
+        {
+          "kind": "prop",
+          "x": 0.67,
+          "y": 0.42,
+          "scale": 1.0,
+          "name": "bulb",
+          "fill": "solid",
+          "glow": true,
+          "color": "primary"
+        },
+        {
+          "kind": "arrow",
+          "from": [
+            0.47,
+            0.49
+          ],
+          "to": [
+            0.58,
+            0.43
+          ],
+          "curve": -0.16,
+          "color": "accent"
+        }
+      ],
+      "lottie": {
+        "asset": "lottie/idea-spark",
+        "x": 0.67,
+        "y": 0.26,
+        "size": 0.12,
+        "start": 0.3
+      },
+      "motion": "punch-in",
+      "title_animation": "chars-pop",
+      "beats": [
+        {
+          "at": 0.55,
+          "item": 2,
+          "effect": "glow"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "seconds": 3.0,
+      "title": "Count what it costs",
+      "subtitle": "Small numbers, kept honestly.",
+      "entrance": "doodle/sweep",
+      "motion": "drift-left",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.86,
+          "w": 0.86,
+          "color": "line"
+        },
+        {
+          "kind": "prop",
+          "x": 0.26,
+          "y": 0.62,
+          "scale": 0.8,
+          "name": "calculator",
+          "color": "ink"
+        },
+        {
+          "kind": "prop",
+          "x": 0.55,
+          "y": 0.62,
+          "scale": 0.72,
+          "name": "rupee",
+          "color": "primary"
+        },
+        {
+          "kind": "prop",
+          "x": 0.8,
+          "y": 0.62,
+          "scale": 0.8,
+          "name": "chart",
+          "fill": "hatch",
+          "color": "accent"
+        },
+        {
+          "kind": "text",
+          "x": 0.55,
+          "y": 0.34,
+          "text": "0",
+          "size": "lg",
+          "color": "primary",
+          "counter": {
+            "from": 0,
+            "to": 1250,
+            "prefix": "₹",
+            "at": 0.35
+          }
+        }
+      ],
+      "title_animation": "scramble",
+      "beats": [
+        {
+          "at": 0.8,
+          "item": 3,
+          "effect": "pop"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "seconds": 3.0,
+      "title": "Send it out into the world",
+      "subtitle": "A customer is one delivery away.",
+      "entrance": "doodle/rise",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.86,
+          "w": 0.88,
+          "color": "line"
+        },
+        {
+          "kind": "path",
+          "points": [
+            [
+              0.24,
+              0.62
+            ],
+            [
+              0.5,
+              0.36
+            ],
+            [
+              0.84,
+              0.48
+            ]
+          ],
+          "color": "muted",
+          "dashed": true
+        },
+        {
+          "kind": "prop",
+          "x": 0.24,
+          "y": 0.62,
+          "scale": 0.85,
+          "name": "parcel",
+          "fill": "solid",
+          "color": "primary",
+          "travel": {
+            "along": 1,
+            "from": 0.3,
+            "to": 0.8
+          }
+        },
+        {
+          "kind": "prop",
+          "x": 0.55,
+          "y": 0.62,
+          "scale": 0.9,
+          "name": "truck",
+          "color": "ink"
+        },
+        {
+          "kind": "prop",
+          "x": 0.84,
+          "y": 0.6,
+          "scale": 0.7,
+          "name": "pin",
+          "color": "accent",
+          "glow": true
+        }
+      ],
+      "lottie": {
+        "asset": "lottie/dot-loader",
+        "x": 0.5,
+        "y": 0.28,
+        "size": 0.22,
+        "color": "muted",
+        "loop": true
+      },
+      "motion": "orbit",
+      "title_animation": "line-wipe",
+      "beats": [
+        {
+          "at": 0.88,
+          "item": 4,
+          "effect": "pulse"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "seconds": 2.8,
+      "title": "Check the one that worked",
+      "subtitle": "Then do that one again.",
+      "entrance": "doodle/elastic",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.86,
+          "w": 0.8,
+          "color": "line"
+        },
+        {
+          "kind": "prop",
+          "x": 0.32,
+          "y": 0.6,
+          "scale": 0.85,
+          "name": "checklist",
+          "color": "ink"
+        },
+        {
+          "kind": "figure",
+          "x": 0.7,
+          "y": 0.58,
+          "scale": 0.85,
+          "pose": "present",
+          "face": "proud",
+          "color": "primary",
+          "life": "bob"
+        }
+      ],
+      "lottie": {
+        "asset": "lottie/check-pop",
+        "x": 0.32,
+        "y": 0.6,
+        "size": 0.3,
+        "color": "accent",
+        "start": 0.6
+      },
+      "motion": "breathe",
+      "title_animation": "typewriter"
+    },
+    {
+      "id": "06",
+      "seconds": 3.0,
+      "title": "Keep moving forward",
+      "subtitle": "Small progress compounds.",
+      "entrance": "doodle/bounce",
+      "motion": "zoom-in",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.84,
+          "w": 0.88,
+          "color": "line"
+        },
+        {
+          "kind": "figure",
+          "x": 0.33,
+          "y": 0.6,
+          "scale": 0.86,
+          "pose": "celebrate",
+          "face": "grin",
+          "color": "primary"
+        },
+        {
+          "kind": "prop",
+          "x": 0.73,
+          "y": 0.58,
+          "scale": 0.95,
+          "name": "trophy",
+          "fill": "solid",
+          "color": "accent"
+        },
+        {
+          "kind": "path",
+          "points": [
+            [
+              0.45,
+              0.73
+            ],
+            [
+              0.56,
+              0.6
+            ],
+            [
+              0.67,
+              0.48
+            ]
+          ],
+          "wave": 1,
+          "color": "primary"
+        },
+        {
+          "kind": "shape",
+          "x": 0.5,
+          "y": 0.22,
+          "w": 0.16,
+          "h": 0.16,
+          "name": "circle",
+          "fill": "solid",
+          "color": "primary",
+          "morph": {
+            "to": "star",
+            "at": 0.55
+          }
+        }
+      ],
+      "lottie": {
+        "asset": "lottie/confetti-burst",
+        "x": 0.5,
+        "y": 0.42,
+        "size": 0.85,
+        "color": "accent",
+        "start": 0.5
+      },
+      "title_animation": "chars-wave",
+      "beats": [
+        {
+          "at": 0.75,
+          "item": 2,
+          "effect": "stars"
+        }
+      ],
+      "exit": "shrink"
+    }
+  ]
+}

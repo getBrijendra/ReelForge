@@ -1,0 +1,1180 @@
+{
+  "version": 1,
+  "units_per_metre": 40,
+  "assets": [
+    {
+      "id": "airport-trolley",
+      "name": "Airport luggage trolley",
+      "kind": "model",
+      "version": 1,
+      "description": "Tubular-steel airport baggage trolley with a shallow ribbed luggage platform, leaning rod backrest, blue plastic push handle with brake bar, fixed rear wheels and swivelling front casters; wheels roll with setTravel().",
+      "tags": [
+        "airport",
+        "trolley",
+        "luggage",
+        "baggage",
+        "cart",
+        "travel",
+        "arrivals",
+        "terminal",
+        "wheels",
+        "journey",
+        "trip",
+        "flight"
+      ],
+      "module": "models/airport-trolley/airport-trolley.js",
+      "size": [
+        24.4,
+        43.2,
+        42.6
+      ],
+      "size_m": [
+        0.61,
+        1.08,
+        1.065
+      ],
+      "parts": [
+        "trolley",
+        "frameLeft",
+        "frameRight",
+        "nose",
+        "crossbars",
+        "backrest",
+        "platform",
+        "handle",
+        "handleBar",
+        "brakeBar",
+        "wheelRL",
+        "wheelRR",
+        "casterFL",
+        "casterFR",
+        "wheelFL",
+        "wheelFR"
+      ],
+      "anchors": [
+        "platform",
+        "handle",
+        "backrestBase",
+        "contactRL",
+        "contactRR",
+        "contactFL",
+        "contactFR"
+      ],
+      "params": {
+        "handleColor": {
+          "default": "#2a5cb0",
+          "doc": "plastic push-handle colour"
+        },
+        "width": {
+          "default": 21,
+          "doc": "rail-to-rail width (centre of the tubes)"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: steel, handle, mat, rubber, hub, dark"
+        }
+      },
+      "api": [
+        "setTravel(distance)",
+        "setSwivel(rad | [left, right])",
+        "setBrake(k 0..1)"
+      ],
+      "uses": [],
+      "preview": "models/airport-trolley/preview.png",
+      "source": {
+        "project": "project-whv83cfv",
+        "frame": "01",
+        "date": "2026-09-29"
+      },
+      "added": "2026-09-29",
+      "used_in": [
+        {
+          "project": "project-whv83cfv",
+          "frame": "01",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "id": "coffee-mug",
+      "name": "Coffee mug",
+      "kind": "model",
+      "version": 1,
+      "description": "Glazed ceramic mug (lathe profile) with a torus handle and a glossy coffee surface; steam anchor at the rim.",
+      "tags": [
+        "mug",
+        "cup",
+        "coffee",
+        "tea",
+        "chai",
+        "morning",
+        "breakfast",
+        "desk",
+        "drink",
+        "kitchen"
+      ],
+      "module": "models/coffee-mug/coffee-mug.js",
+      "size": [
+        4.3,
+        3.04,
+        2.8
+      ],
+      "size_m": [
+        0.107,
+        0.076,
+        0.07
+      ],
+      "parts": [
+        "mug",
+        "mugBody",
+        "mugHandle",
+        "coffee"
+      ],
+      "anchors": [
+        "steam",
+        "rim"
+      ],
+      "params": {
+        "color": {
+          "default": "#7a3f2a",
+          "doc": "glaze colour (keep albedo <= 0.55 on light colours)"
+        },
+        "filled": {
+          "default": true,
+          "doc": "show the coffee surface"
+        },
+        "fill": {
+          "default": 0.86,
+          "doc": "coffee level, 0..1 of the inner height"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: glaze, coffee"
+        }
+      },
+      "api": [
+        "setFill(level)"
+      ],
+      "uses": [],
+      "preview": "models/coffee-mug/preview.png",
+      "source": {
+        "project": "project-rk5uyuar",
+        "frame": "01",
+        "date": "2026-09-26",
+        "note": "extracted into the library 2026-09-28"
+      },
+      "added": "2026-09-28",
+      "used_in": []
+    },
+    {
+      "id": "desk-clock",
+      "name": "LED desk clock",
+      "kind": "model",
+      "version": 1,
+      "description": "Rounded alarm clock with an LED face drawn on a canvas; setTime('09:00') and a blinking colon for deadline / morning / time-pressure beats.",
+      "tags": [
+        "clock",
+        "alarm",
+        "time",
+        "deadline",
+        "morning",
+        "schedule",
+        "desk",
+        "led",
+        "hour",
+        "late"
+      ],
+      "module": "models/desk-clock/desk-clock.js",
+      "size": [
+        3.3,
+        1.6,
+        1.4
+      ],
+      "size_m": [
+        0.082,
+        0.04,
+        0.035
+      ],
+      "parts": [
+        "clock",
+        "clockBody",
+        "clockDisplay"
+      ],
+      "anchors": [
+        "face"
+      ],
+      "params": {
+        "time": {
+          "default": "08:59",
+          "doc": "HH:MM shown on the face"
+        },
+        "suffix": {
+          "default": "AM",
+          "doc": "small badge text; '' hides it"
+        },
+        "ledColor": {
+          "default": "#ff8a5c",
+          "doc": "segment colour"
+        },
+        "alarm": {
+          "default": true,
+          "doc": "draw the alarm bell"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: body"
+        }
+      },
+      "api": [
+        "setTime(label, colonOn = true)"
+      ],
+      "uses": [],
+      "preview": "models/desk-clock/preview.png",
+      "source": {
+        "project": "project-rk5uyuar",
+        "frame": "01",
+        "date": "2026-09-26",
+        "note": "extracted into the library 2026-09-28"
+      },
+      "added": "2026-09-28",
+      "used_in": []
+    },
+    {
+      "id": "display-plinth",
+      "name": "Display plinth with light ring",
+      "kind": "model",
+      "version": 1,
+      "description": "A low round stone pedestal with a stepped base, tapered drum and overhanging cap, and an inset emissive light ring on top; a stage for floating or presenting a hero object.",
+      "tags": [
+        "pedestal",
+        "plinth",
+        "stand",
+        "display",
+        "podium",
+        "stage",
+        "showcase",
+        "museum",
+        "base",
+        "platform",
+        "product",
+        "hero"
+      ],
+      "module": "models/display-plinth/display-plinth.js",
+      "size": [
+        12.3,
+        5.2,
+        12.3
+      ],
+      "size_m": [
+        0.307,
+        0.13,
+        0.307
+      ],
+      "parts": [
+        "plinth",
+        "base",
+        "drum",
+        "cap",
+        "ring",
+        "band"
+      ],
+      "anchors": [
+        "top"
+      ],
+      "params": {
+        "radius": {
+          "default": 5.6,
+          "doc": "cap radius; the base steps out 10 % wider"
+        },
+        "height": {
+          "default": 5.2,
+          "doc": "total height, top surface at this y"
+        },
+        "glowColor": {
+          "default": "#ffcf8a",
+          "doc": "light ring colour"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: stone, trim, glow"
+        }
+      },
+      "api": [
+        "setGlow(k 0..1)"
+      ],
+      "uses": [],
+      "preview": "models/display-plinth/preview.png",
+      "source": {
+        "project": "project-nhbe5dnh",
+        "frame": "01",
+        "date": "2026-09-29"
+      },
+      "added": "2026-09-29",
+      "used_in": [
+        {
+          "project": "project-nhbe5dnh",
+          "frame": "01",
+          "date": "2026-09-29"
+        },
+        {
+          "project": "project-5zf8kym8",
+          "frame": "01",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "kind": "model",
+      "version": 1,
+      "description": "Graphite 14-unit laptop with instanced keys, trackpad, rubber feet and a hinged lid; the screen takes any texture (default: an abstract text-free desktop).",
+      "tags": [
+        "laptop",
+        "computer",
+        "notebook",
+        "work",
+        "office",
+        "desk",
+        "screen",
+        "tech",
+        "study",
+        "remote work"
+      ],
+      "module": "models/laptop/laptop.js",
+      "size": [
+        14.0,
+        9.9,
+        9.6
+      ],
+      "size_m": [
+        0.35,
+        0.247,
+        0.24
+      ],
+      "parts": [
+        "laptop",
+        "base",
+        "keys",
+        "trackpad",
+        "hinge",
+        "lidPivot",
+        "lid",
+        "bezel",
+        "screen",
+        "webcam",
+        "lipNotch"
+      ],
+      "anchors": [
+        "screenCentre",
+        "keyboardCentre",
+        "hinge"
+      ],
+      "params": {
+        "lid": {
+          "default": 106,
+          "doc": "opening angle in degrees from the deck (0 closed, 106 hero)"
+        },
+        "screen": {
+          "default": null,
+          "doc": "THREE.Texture, or a function (ctx2d, w, h) that paints a 1536x960 canvas; null = abstract desktop"
+        },
+        "screenGlow": {
+          "default": 0.85,
+          "doc": "emissive intensity of the panel"
+        },
+        "renderer": {
+          "default": null,
+          "doc": "WebGLRenderer, only for texture anisotropy"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: graphite, graphiteDark, key, trackpad, bezel, rubber, lens, screen"
+        }
+      },
+      "api": [
+        "setLid(deg)",
+        "setScreenGlow(intensity)",
+        "screenTexture"
+      ],
+      "uses": [],
+      "preview": "models/laptop/preview.png",
+      "source": {
+        "project": "project-rk5uyuar",
+        "frame": "01",
+        "date": "2026-09-26",
+        "note": "extracted into the library 2026-09-28"
+      },
+      "added": "2026-09-28",
+      "used_in": [
+        {
+          "project": "project-txv6wnh8",
+          "frame": "01",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "id": "launch-pad",
+      "name": "Rocket launch pad with tower",
+      "kind": "model",
+      "version": 1,
+      "description": "An octagonal concrete launch platform with a flame trench and four-post mount, a 52 m lattice umbilical tower with two swing-away service arms and red beacons, and four floodlight poles at night.",
+      "tags": [
+        "launch pad",
+        "launchpad",
+        "rocket",
+        "tower",
+        "gantry",
+        "spaceport",
+        "floodlight",
+        "launch site",
+        "platform",
+        "space",
+        "night",
+        "isro"
+      ],
+      "module": "models/launch-pad/launch-pad.js",
+      "size": [
+        1840,
+        2140,
+        1840
+      ],
+      "size_m": [
+        46.0,
+        53.5,
+        46.0
+      ],
+      "parts": [
+        "pad",
+        "platform",
+        "trench",
+        "mount",
+        "tower",
+        "arm0",
+        "arm1",
+        "beacons",
+        "floods"
+      ],
+      "anchors": [
+        "mount",
+        "trenchExitA",
+        "trenchExitB",
+        "flood0",
+        "flood1",
+        "flood2",
+        "flood3",
+        "towerTop"
+      ],
+      "params": {
+        "rocketRadius": {
+          "default": 2.3,
+          "doc": "metres; where the arms reach and the mount posts stand"
+        },
+        "towerHeight": {
+          "default": 52,
+          "doc": "metres"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: concrete, dark, steel, red, arm, lamp, beacon"
+        }
+      },
+      "api": [
+        "setArms(k 0..1 retracted)",
+        "setLights(floods 0..1, beacon 0..1)"
+      ],
+      "uses": [],
+      "preview": "models/launch-pad/preview.png",
+      "source": {
+        "project": "project-5zf8kym8",
+        "frame": "02",
+        "date": "2026-10-05"
+      },
+      "added": "2026-10-05",
+      "used_in": [
+        {
+          "project": "project-5zf8kym8",
+          "frame": "02",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "launch-rocket",
+      "name": "Orbital launch rocket with boosters",
+      "kind": "model",
+      "version": 1,
+      "description": "A slender white two-stage orbital launch rocket, 47 m tall: black interstage, four strap-on boosters, a two-piece fairing over four small satellites, engine bells and layered flame plumes; every stage is a separate part for separation shots.",
+      "tags": [
+        "rocket",
+        "launch",
+        "launcher",
+        "space",
+        "orbit",
+        "satellite",
+        "booster",
+        "liftoff",
+        "isro",
+        "spacecraft",
+        "fairing",
+        "payload"
+      ],
+      "module": "models/launch-rocket/launch-rocket.js",
+      "size": [
+        222,
+        1960,
+        222
+      ],
+      "size_m": [
+        5.55,
+        49.0,
+        5.55
+      ],
+      "parts": [
+        "rocket",
+        "coreStage",
+        "interstage",
+        "upperStage",
+        "fairingL",
+        "fairingR",
+        "payload0",
+        "payload1",
+        "payload2",
+        "payload3",
+        "booster0",
+        "booster1",
+        "booster2",
+        "booster3",
+        "corePlume",
+        "boosterPlume0",
+        "upperPlume"
+      ],
+      "anchors": [
+        "base",
+        "coreNozzle",
+        "upperNozzle",
+        "stageJoint",
+        "payloadCentre",
+        "tip"
+      ],
+      "params": {
+        "boosters": {
+          "default": 4,
+          "doc": "strap-on boosters, 0-6"
+        },
+        "renderer": {
+          "default": null,
+          "doc": "WebGLRenderer, for texture anisotropy"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: white, fairing, skin, black, metal, nozzle, gold, panel, flameCore, flameOuter, flameGlow, upperFlame"
+        }
+      },
+      "api": [
+        "setThrust({core, boosters, upper} 0..1, time)",
+        "dims"
+      ],
+      "uses": [],
+      "preview": "models/launch-rocket/preview.png",
+      "source": {
+        "project": "project-5zf8kym8",
+        "frame": "02",
+        "date": "2026-10-05"
+      },
+      "added": "2026-10-05",
+      "used_in": [
+        {
+          "project": "project-5zf8kym8",
+          "frame": "02",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "offer-letter",
+      "name": "Offer letter with wax seal",
+      "kind": "model",
+      "version": 1,
+      "description": "An upright A4 letter (8.4 x 11.9) with a folded top-right corner, dark ink bars instead of words, a signature stroke and a red wax seal with ribbon tails; the page bends through setBend() and the seal is a separate part that can be dropped or stamped.",
+      "tags": [
+        "letter",
+        "offer",
+        "job",
+        "document",
+        "paper",
+        "contract",
+        "seal",
+        "wax",
+        "certificate",
+        "hiring",
+        "career",
+        "mail"
+      ],
+      "module": "models/offer-letter/offer-letter.js",
+      "size": [
+        8.4,
+        11.88,
+        0.4
+      ],
+      "size_m": [
+        0.21,
+        0.297,
+        0.01
+      ],
+      "parts": [
+        "letter",
+        "page",
+        "pageBack",
+        "flap",
+        "seal",
+        "sealBody",
+        "emblem",
+        "ribbons"
+      ],
+      "anchors": [
+        "seal",
+        "centre",
+        "top"
+      ],
+      "params": {
+        "width": {
+          "default": 8.4,
+          "doc": "page width (A4 = 8.4 library units)"
+        },
+        "height": {
+          "default": 11.88,
+          "doc": "page height"
+        },
+        "fold": {
+          "default": 1.9,
+          "doc": "leg length of the folded top-right corner; 0 = no fold"
+        },
+        "segments": {
+          "default": [
+            28,
+            40
+          ],
+          "doc": "page grid used by setBend"
+        },
+        "sealAt": {
+          "default": [
+            1.9,
+            2.5
+          ],
+          "doc": "seal centre on the page, x from the centre line, y from the bottom edge"
+        },
+        "sealRadius": {
+          "default": 1.25,
+          "doc": "wax seal radius"
+        },
+        "ink": {
+          "default": null,
+          "doc": "function (ctx, w, h) painting the page face (1024 x 1448 canvas); null = letterhead, paragraph bars and a signature"
+        },
+        "renderer": {
+          "default": null,
+          "doc": "WebGLRenderer, only for texture anisotropy"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: paper, paperBack, flap, wax, emblem, ribbon"
+        }
+      },
+      "api": [
+        "setBend(k 0..1, time)",
+        "bendZ(x, y) -> z offset of the page at page point (x, y)",
+        "dims = { w, h, fold, sealRadius, sealHeight }"
+      ],
+      "uses": [],
+      "preview": "models/offer-letter/preview.png",
+      "source": {
+        "project": "project-nhbe5dnh",
+        "frame": "01",
+        "date": "2026-09-29"
+      },
+      "added": "2026-09-29",
+      "used_in": [
+        {
+          "project": "project-nhbe5dnh",
+          "frame": "01",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "id": "road-tiles",
+      "name": "Road tiles (pothole route)",
+      "kind": "model",
+      "version": 1,
+      "description": "A small winding route of separate uneven asphalt tiles along a curve, some broken by potholes, the rest with a dashed lane line; every tile is its own part so it can jolt, fall or pop in on its own.",
+      "tags": [
+        "road",
+        "pothole",
+        "commute",
+        "traffic",
+        "route",
+        "street",
+        "asphalt",
+        "city",
+        "travel",
+        "infrastructure",
+        "map",
+        "journey"
+      ],
+      "module": "models/road-tiles/road-tiles.js",
+      "size": [
+        14.0,
+        0.62,
+        16.0
+      ],
+      "size_m": [
+        0.35,
+        0.015,
+        0.4
+      ],
+      "parts": [
+        "road",
+        "tile0",
+        "tileN (one per tile)",
+        "pothole<i>",
+        "lane<i>"
+      ],
+      "anchors": [
+        "start",
+        "end"
+      ],
+      "params": {
+        "count": {
+          "default": 11,
+          "doc": "number of tiles along the route"
+        },
+        "path": {
+          "default": null,
+          "doc": "array of [x, z] control points (library units) for the CatmullRom route; null = an S-bend about 14 x 16"
+        },
+        "tile": {
+          "default": 1.9,
+          "doc": "tile width and length"
+        },
+        "gap": {
+          "default": 0.16,
+          "doc": "gap between tiles along the route"
+        },
+        "thickness": {
+          "default": [
+            0.34,
+            0.5
+          ],
+          "doc": "min / max slab thickness: the unevenness"
+        },
+        "potholes": {
+          "default": [
+            1,
+            4,
+            5,
+            8
+          ],
+          "doc": "indices of tiles that carry a pothole instead of a lane dash"
+        },
+        "seed": {
+          "default": 7,
+          "doc": "seed for thickness, yaw jitter and pothole shapes"
+        },
+        "renderer": {
+          "default": null,
+          "doc": "WebGLRenderer, only for texture anisotropy"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: asphalt, lane, edge, pothole, rubble"
+        }
+      },
+      "api": [
+        "tiles[i] = { mesh, rest: { position, quaternion }, size: [w, h, d], pothole }",
+        "pathCurve"
+      ],
+      "uses": [],
+      "preview": "models/road-tiles/preview.png",
+      "source": {
+        "project": "project-txv6wnh8",
+        "frame": "01",
+        "date": "2026-09-28"
+      },
+      "added": "2026-09-28",
+      "used_in": [
+        {
+          "project": "project-txv6wnh8",
+          "frame": "01",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "id": "suitcase",
+      "name": "Hard-shell spinner suitcase",
+      "kind": "model",
+      "version": 1,
+      "description": "Rounded hard-shell cabin suitcase with raised ribs, zip seam, telescoping handle, top carry handle, blank luggage tag and four spinner wheels; setHandle() extends the handle.",
+      "tags": [
+        "suitcase",
+        "luggage",
+        "bag",
+        "travel",
+        "airport",
+        "trip",
+        "packing",
+        "baggage",
+        "holiday",
+        "journey",
+        "visa",
+        "flight"
+      ],
+      "module": "models/suitcase/suitcase.js",
+      "size": [
+        17.0,
+        26.0,
+        10.6
+      ],
+      "size_m": [
+        0.425,
+        0.65,
+        0.265
+      ],
+      "parts": [
+        "suitcase",
+        "shell",
+        "ribs",
+        "seam",
+        "handle",
+        "carry",
+        "tag",
+        "wheels"
+      ],
+      "anchors": [
+        "top",
+        "front",
+        "base"
+      ],
+      "params": {
+        "color": {
+          "default": "#b4522a",
+          "doc": "shell colour (keep albedo <= 0.55)"
+        },
+        "tagColor": {
+          "default": "#2f6f6a",
+          "doc": "luggage tag colour"
+        },
+        "width": {
+          "default": 17,
+          "doc": "shell width (x)"
+        },
+        "height": {
+          "default": 26,
+          "doc": "overall height including the wheels"
+        },
+        "depth": {
+          "default": 10,
+          "doc": "shell depth (z)"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: shell, trim, metal, rubber, tag"
+        }
+      },
+      "api": [
+        "setHandle(k 0..1)"
+      ],
+      "uses": [],
+      "preview": "models/suitcase/preview.png",
+      "source": {
+        "project": "project-whv83cfv",
+        "frame": "01",
+        "date": "2026-09-29"
+      },
+      "added": "2026-09-29",
+      "used_in": [
+        {
+          "project": "project-whv83cfv",
+          "frame": "01",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "id": "tally-counter",
+      "name": "Mechanical tally counter",
+      "kind": "model",
+      "version": 1,
+      "description": "A palm-sized dark gunmetal hand tally counter: four cream digit wheels behind a glass window that roll like an odometer, a brass thumb lever on top and a knurled reset knob on the side.",
+      "tags": [
+        "counter",
+        "tally",
+        "clicker",
+        "counting",
+        "number",
+        "odometer",
+        "habit",
+        "tracking",
+        "score",
+        "metric",
+        "repetition",
+        "hand tool"
+      ],
+      "module": "models/tally-counter/tally-counter.js",
+      "size": [
+        3.0,
+        3.1,
+        1.3
+      ],
+      "size_m": [
+        0.075,
+        0.077,
+        0.033
+      ],
+      "parts": [
+        "counter",
+        "body",
+        "bezel",
+        "glass",
+        "cavity",
+        "wheel0",
+        "wheel1",
+        "wheel2",
+        "wheel3",
+        "leverPivot",
+        "lever",
+        "thumbPad",
+        "spring",
+        "knob",
+        "feet"
+      ],
+      "anchors": [
+        "base",
+        "top",
+        "window",
+        "leverTip"
+      ],
+      "params": {
+        "digits": {
+          "default": 4,
+          "doc": "number of digit wheels (1-6)"
+        },
+        "count": {
+          "default": 0,
+          "doc": "starting value; setCount() changes it"
+        },
+        "renderer": {
+          "default": null,
+          "doc": "WebGLRenderer, for texture anisotropy"
+        },
+        "materials": {
+          "default": {},
+          "doc": "overrides by name: body, steel, brass, drum, cavity, rubber, glass"
+        }
+      },
+      "api": [
+        "setCount(n)",
+        "setPress(k 0..1)",
+        "digits"
+      ],
+      "uses": [],
+      "preview": "models/tally-counter/preview.png",
+      "source": {
+        "project": "project-5zf8kym8",
+        "frame": "01",
+        "date": "2026-10-05"
+      },
+      "added": "2026-10-05",
+      "used_in": [
+        {
+          "project": "project-5zf8kym8",
+          "frame": "01",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "desk-morning",
+      "name": "Morning desk (laptop, mug, clock)",
+      "kind": "scene",
+      "version": 1,
+      "description": "Work desk vignette: open laptop centre, coffee mug front-left, LED clock front-right on a dark mat. Each child keeps its own API (desk.laptop.setLid, desk.clock.setTime, desk.mug.setFill).",
+      "tags": [
+        "desk",
+        "office",
+        "work",
+        "morning",
+        "workspace",
+        "routine",
+        "productivity",
+        "meeting",
+        "deadline",
+        "work from home"
+      ],
+      "module": "scenes/desk-morning/desk-morning.js",
+      "size": [
+        30.0,
+        9.9,
+        22.0
+      ],
+      "size_m": [
+        0.75,
+        0.247,
+        0.55
+      ],
+      "parts": [
+        "deskRig",
+        "deskMat",
+        "laptop",
+        "mug",
+        "clock"
+      ],
+      "anchors": [
+        "steam",
+        "screenCentre",
+        "clockFace"
+      ],
+      "params": {
+        "laptop": {
+          "default": {},
+          "doc": "options passed to laptop.build"
+        },
+        "mug": {
+          "default": {},
+          "doc": "options passed to coffee-mug.build"
+        },
+        "clock": {
+          "default": {},
+          "doc": "options passed to desk-clock.build"
+        },
+        "mat": {
+          "default": true,
+          "doc": "draw the desk mat (keep it >= 80x64 when the frame is portrait and the mat edge would show)"
+        },
+        "matSize": {
+          "default": [
+            30,
+            22
+          ],
+          "doc": "mat width, depth"
+        },
+        "renderer": {
+          "default": null,
+          "doc": "passed through for texture anisotropy"
+        }
+      },
+      "api": [
+        "laptop",
+        "mug",
+        "clock"
+      ],
+      "uses": [
+        "laptop",
+        "coffee-mug",
+        "desk-clock"
+      ],
+      "preview": "scenes/desk-morning/preview.png",
+      "source": {
+        "project": "project-rk5uyuar",
+        "frame": "01",
+        "date": "2026-09-26",
+        "note": "composed from the rk5uyuar desk 2026-09-28"
+      },
+      "added": "2026-09-28",
+      "used_in": []
+    },
+    {
+      "id": "dotted-path",
+      "name": "Dotted path (unresolved route)",
+      "kind": "effect",
+      "version": 1,
+      "description": "A trail of small glowing dots on the ground that lights up from its start as progress runs, then frays into faint branches ending in hollow rings: a journey or career path with no settled destination.",
+      "tags": [
+        "path",
+        "route",
+        "journey",
+        "career",
+        "future",
+        "dots",
+        "trail",
+        "roadmap",
+        "uncertain",
+        "choice",
+        "direction",
+        "steps"
+      ],
+      "module": "effects/dotted-path/dotted-path.js",
+      "size": [
+        20.0,
+        0.9,
+        50.0
+      ],
+      "size_m": [
+        0.5,
+        0.022,
+        1.25
+      ],
+      "parts": [
+        "dottedPath",
+        "dots",
+        "rings"
+      ],
+      "anchors": [
+        "start",
+        "end"
+      ],
+      "params": {
+        "path": {
+          "default": null,
+          "doc": "[x, z] control points of the main route (library units); null = a gentle S going away along -z"
+        },
+        "branches": {
+          "default": null,
+          "doc": "array of [x, z] point lists, each starting at the end of the main route; null = three forks"
+        },
+        "spacing": {
+          "default": 1.7,
+          "doc": "distance between dots"
+        },
+        "radius": {
+          "default": 0.34,
+          "doc": "dot radius"
+        },
+        "color": {
+          "default": "#ffb45c",
+          "doc": "lit dot colour"
+        },
+        "branchColor": {
+          "default": "#9fb4dc",
+          "doc": "colour of the faint forks and end rings"
+        },
+        "mainShare": {
+          "default": 0.72,
+          "doc": "share of progress spent on the main route before the forks light"
+        }
+      },
+      "api": [
+        "setProgress(p 0..1, time)",
+        "count",
+        "curve"
+      ],
+      "uses": [],
+      "preview": "effects/dotted-path/preview.png",
+      "source": {
+        "project": "project-nhbe5dnh",
+        "frame": "01",
+        "date": "2026-09-29"
+      },
+      "added": "2026-09-29",
+      "used_in": [
+        {
+          "project": "project-nhbe5dnh",
+          "frame": "01",
+          "date": "2026-09-29"
+        }
+      ]
+    }
+  ]
+}

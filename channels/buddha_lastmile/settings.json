@@ -1,0 +1,62 @@
+{
+  "series": "Buddha Lastmile",
+  "description": "Making Software Engineers Sleep Peacefully At Night. Every episode takes one real work-or-life problem of a software engineer - on-call dread, layoffs, harsh code reviews, comparison, 2 AM replaying of a meeting - and solves it with one teaching of the Buddha, landed in a scene from today's tech workplace.",
+  "audience": "Indian software engineers, 24-40, mid-career, working in product companies or services firms; anxious about AI, layoffs, promotions and sleep; watch on a phone, muted, late at night or in the commute.",
+  "one_line_label": "Buddha's teachings applied to a software engineer's work life, in Hinglish shorts",
+  "language": "hi",
+  "script_language": "Hinglish: spoken Hindi in Devanagari, with the English words engineers actually use kept in Latin letters (sprint, deadline, PR, manager, on-call, Slack, standup, layoff, promotion, AI).",
+  "script_style": "spoken, one person talking to one person, short sentences, one idea per line, no headings, no timestamps, opinionated, warm but direct",
+  "closing_line": "यही है Buddha Lastmile।",
+  "video_type": "shorts",
+  "word_limit_shorts": 330,
+  "word_limit_full_length": 1600,
+  "brand": "बुद्ध लास्टमाइल",
+  "folder_prefix": "project-",
+  "previous_scripts_in_prompt": 8,
+  "temperature": 0.9,
+  "diagram_prompt": "This deck is for a Hinglish YouTube Short watched muted on a phone by a software engineer at night. Viewer-satisfaction rules for the frames: frame 01 is the hook and must carry the strongest 2-4 words of the opening line as a huge title, readable in under a second; every frame states exactly one idea; a visual change at least every 5-7 seconds of narration; around every 30 seconds put a re-hook frame (a question card or a reveal) that gives a reason to keep watching; keep all text inside the vertical safe area, large enough for a 6-inch phone; show the engineer's world concretely (laptop, Slack ping, on-call phone, standup, PR comments) and keep the Buddha motif subtle (a lamp, a lotus, a still figure) rather than a temple; the last frame must echo the first frame's image or words so a replay feels natural; keep one consistent palette and typography across the deck so the channel is recognisable in the feed.",
+  "upload_hashtags": [
+    "#BuddhaLastmile",
+    "#SoftwareEngineer"
+  ],
+  "upload_description_footer": "Buddha Lastmile: हर episode में एक software engineer की एक problem, और Buddha की एक teaching।",
+  "upload_category": "Education",
+  "upload_altered_content": false,
+  "thumbnail_eyebrow": "BUDDHA LASTMILE",
+  "thumbnail_accent": "#f5a623",
+  "thumbnail_style": "Night-time Indian tech workplace: an engineer's face lit by laptop or phone glow, with one clear readable emotion (dread, sting, relief, a wry half-smile); one subtle Buddhist motif (an oil lamp, a lotus, a still seated silhouette), never a temple; deep saturated indigo and teal colour blocks with warm amber lamp light and a rim light separating the subject; never a white- or black-dominant background.",
+  "audience_peak_time": "22:00",
+  "timezone": "Asia/Kolkata",
+  "audience_place": "India's tech hubs: Bengaluru, Hyderabad, Pune, Chennai, Delhi NCR",
+  "publish_lead_hours": 3,
+  "cast": [
+    "buddha",
+    "monk",
+    {
+      "id": "engineer",
+      "from": "engineer_man",
+      "label": "The engineer (viewer)",
+      "description": "the viewer: a mid-career Indian software engineer, tired, anxious, lit by a laptop at night"
+    },
+    {
+      "id": "engineer_woman",
+      "from": "engineer_woman"
+    },
+    "manager",
+    "junior_dev",
+    "hr_woman",
+    "support_agent"
+  ],
+  "pipeline_settings": {
+    "audio": {
+      "voice": "Gacrux",
+      "language": "hi-IN",
+      "instruct": "नीचे दिया गया पूरा पाठ जस का तस पढ़िए",
+      "temperature": 0.4,
+      "seed": 7
+    },
+    "diagrams": {
+      "theme": "paper"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "doodle/grow",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "grow",
+  "parameters": {
+    "stagger_seconds": 0.15,
+    "entrance_seconds": 0.5
+  },
+  "description": "Scales each item up from nothing around its own centre."
+}

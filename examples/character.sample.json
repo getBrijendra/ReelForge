@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "theme": "paper",
+  "aspect": "16:9",
+  "fps": 30,
+  "brand": "character sample",
+  "scenes": [
+    {
+      "id": "01",
+      "seconds": 6.0,
+      "title": "Three habits that compound",
+      "entrance": "doodle/pop-in",
+      "motion": "settle",
+      "doodle": [
+        {
+          "kind": "character",
+          "x": 0.3,
+          "y": 0.56,
+          "build": "man",
+          "outfit": "suit",
+          "pose": "stand",
+          "face": "smile",
+          "narrator": true,
+          "acting": [
+            {"at": 0.12, "pose": "explain"},
+            {"at": 0.45, "pose": "point-up", "emote": "idea"},
+            {"at": 0.72, "pose": "pointer"}
+          ]
+        },
+        {"kind": "prop", "x": 0.72, "y": 0.5, "scale": 0.8, "name": "chart", "color": "primary"}
+      ]
+    },
+    {
+      "id": "02",
+      "seconds": 5.0,
+      "title": "Stress shows up in the body",
+      "entrance": "doodle/pop-in",
+      "motion": "none",
+      "doodle": [
+        {
+          "kind": "character",
+          "x": 0.34,
+          "y": 0.56,
+          "build": "woman",
+          "outfit": "sweater",
+          "pose": "stand",
+          "face": "worry",
+          "acting": [
+            {"at": 0.15, "pose": "pain-stomach"},
+            {"at": 0.5, "pose": "pain-head", "emote": "sweat"},
+            {"at": 0.8, "pose": "namaste", "face": "smile", "emote": "none"}
+          ]
+        },
+        {"kind": "prop", "x": 0.74, "y": 0.5, "scale": 0.9, "name": "clock", "color": "ink"}
+      ]
+    },
+    {
+      "id": "03",
+      "seconds": 5.0,
+      "title": "Keep walking",
+      "entrance": "doodle/fade",
+      "motion": "none",
+      "doodle": [
+        {"kind": "ground", "y": 0.93, "w": 0.9, "color": "line"},
+        {"kind": "path", "points": [[0.18, 0.56], [0.82, 0.56]], "color": "bg"},
+        {
+          "kind": "character",
+          "x": 0.18,
+          "y": 0.56,
+          "framing": "full",
+          "build": "man",
+          "outfit": "shirt",
+          "face": "smile",
+          "travel": {"along": 1, "from": 0.1, "to": 0.75},
+          "acting": [{"at": 0.8, "pose": "wave", "face": "grin"}]
+        }
+      ]
+    }
+  ]
+}

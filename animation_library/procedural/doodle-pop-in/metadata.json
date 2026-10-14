@@ -1,0 +1,12 @@
+{
+  "id": "doodle/pop-in",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "pop-in",
+  "parameters": {
+    "stagger_seconds": 0.16,
+    "entrance_seconds": 0.42
+  },
+  "description": "Fades and lifts each doodle item in drawing order."
+}

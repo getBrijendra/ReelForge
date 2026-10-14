@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "default_entrance": "doodle/pop-in",
+  "assets": [
+    {
+      "id": "doodle/pop-in",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-pop-in/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "drawn"
+      ],
+      "description": "Fades and lifts each doodle item in drawing order."
+    },
+    {
+      "id": "doodle/draw-on",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-draw-on/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "drawn",
+        "hand"
+      ],
+      "description": "Inks each item stroke by stroke, the way it was drawn."
+    },
+    {
+      "id": "doodle/rise",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-rise/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "calm"
+      ],
+      "description": "Lifts each item into place from below with no scaling."
+    },
+    {
+      "id": "doodle/fade",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-fade/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "quiet"
+      ],
+      "description": "Brings the whole sketch up at once - the quietest entrance."
+    },
+    {
+      "id": "doodle/bounce",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-bounce/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "lively"
+      ],
+      "description": "Overshoots each item slightly before it settles."
+    },
+    {
+      "id": "doodle/sweep",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-sweep/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "lively"
+      ],
+      "description": "Slides each item in from the left, in reading order."
+    },
+    {
+      "id": "doodle/grow",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-grow/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "lively"
+      ],
+      "description": "Scales each item up from nothing around its own centre."
+    },
+    {
+      "id": "doodle/elastic",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-elastic/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "lively",
+        "gsap"
+      ],
+      "description": "Springs each item in with an elastic overshoot - a punchline with give."
+    },
+    {
+      "id": "doodle/spin-in",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-spin-in/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "lively",
+        "gsap"
+      ],
+      "description": "Spins each item in from small, settling with a slight overshoot."
+    },
+    {
+      "id": "doodle/flip",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-flip/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "gsap"
+      ],
+      "description": "Flips each item up like a card turning over - crisp and mechanical."
+    },
+    {
+      "id": "doodle/drop",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-drop/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "weight",
+        "gsap"
+      ],
+      "description": "Drops each item from above and lets it bounce to rest - weight and gravity."
+    },
+    {
+      "id": "doodle/scatter",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-scatter/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "energy",
+        "gsap"
+      ],
+      "description": "Flings every item in from its own random direction, tumbling into place."
+    },
+    {
+      "id": "doodle/blur-in",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-blur-in/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "soft",
+        "gsap"
+      ],
+      "description": "Each item resolves out of a blur, slightly larger than life - dreamy, a memory."
+    },
+    {
+      "id": "doodle/wipe",
+      "version": "1.0.0",
+      "kind": "procedural",
+      "entry": "procedural/doodle-wipe/metadata.json",
+      "tags": [
+        "doodle",
+        "entrance",
+        "clean",
+        "gsap"
+      ],
+      "description": "Reveals each item left to right behind a moving edge - clean and editorial."
+    },
+    {
+      "id": "lottie/idea-spark",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/idea-spark/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 60,
+      "loops": false,
+      "tags": [
+        "idea",
+        "insight",
+        "highlight",
+        "spark"
+      ],
+      "description": "A short eight-point idea spark that can accent a doodle scene."
+    },
+    {
+      "id": "lottie/check-pop",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/check-pop/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 45,
+      "loops": false,
+      "tags": [
+        "done",
+        "confirm",
+        "tick",
+        "success"
+      ],
+      "description": "A ring pops and a tick inks itself in: the beat where something lands."
+    },
+    {
+      "id": "lottie/pulse-ring",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/pulse-ring/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 60,
+      "loops": true,
+      "tags": [
+        "attention",
+        "here",
+        "signal",
+        "loop"
+      ],
+      "description": "Rings breathing outward from a dot. Loops, so it can sit under a whole scene."
+    },
+    {
+      "id": "lottie/confetti-burst",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/confetti-burst/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 36,
+      "loops": false,
+      "tags": [
+        "celebrate",
+        "win",
+        "reward",
+        "finish"
+      ],
+      "description": "Nine pieces thrown outward and tumbling - the payoff at the end of an episode."
+    },
+    {
+      "id": "lottie/arrow-nudge",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/arrow-nudge/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 42,
+      "loops": true,
+      "tags": [
+        "next",
+        "forward",
+        "direction",
+        "loop"
+      ],
+      "description": "Three chevrons pushing to the right, on a loop: keep going, this way."
+    },
+    {
+      "id": "lottie/underline-swipe",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/underline-swipe/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 30,
+      "loops": false,
+      "tags": [
+        "emphasis",
+        "underline",
+        "reveal"
+      ],
+      "description": "One stroke drawn left to right - put it under the word that matters."
+    },
+    {
+      "id": "lottie/star-twinkle",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/star-twinkle/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 48,
+      "loops": false,
+      "tags": [
+        "quality",
+        "favourite",
+        "rating",
+        "delight"
+      ],
+      "description": "A star springing in with a glint."
+    },
+    {
+      "id": "lottie/dot-loader",
+      "version": "1.0.0",
+      "kind": "lottie",
+      "entry": "lottie/dot-loader/v1/asset.json",
+      "fps": 30,
+      "duration_frames": 45,
+      "loops": true,
+      "tags": [
+        "waiting",
+        "progress",
+        "thinking",
+        "loop"
+      ],
+      "description": "Three dots bouncing in turn, for a beat about waiting or working."
+    }
+  ]
+}

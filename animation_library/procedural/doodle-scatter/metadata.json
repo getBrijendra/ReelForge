@@ -1,0 +1,12 @@
+{
+  "id": "doodle/scatter",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "scatter",
+  "parameters": {
+    "stagger_seconds": 0.08,
+    "entrance_seconds": 0.7
+  },
+  "description": "Flings every item in from its own random direction, tumbling into place."
+}

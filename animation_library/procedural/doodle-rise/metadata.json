@@ -1,0 +1,12 @@
+{
+  "id": "doodle/rise",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "rise",
+  "parameters": {
+    "stagger_seconds": 0.14,
+    "entrance_seconds": 0.5
+  },
+  "description": "Lifts each item into place from below with no scaling."
+}

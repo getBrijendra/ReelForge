@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "project": "project-doodletest",
+    "episode": 10,
+    "language": "hi",
+    "theme": "slate",
+    "aspect": "9:16",
+    "frames": 15,
+    "estimated_seconds": 92.9
+  },
+  "frames": [
+    {
+      "id": "01",
+      "type": "stick",
+      "kicker": "कार्यस्थल",
+      "title": "क्या आपका बॉस ऐसा है?",
+      "subtitle": "काम पर मिलने वाली प्रतिक्रिया",
+      "caption": "बॉस और कर्मचारी का रिश्ता",
+      "narration": "क्या आपका बॉस भी ऐसा है…",
+      "scene": [
+        {
+          "kind": "figure",
+          "x": 0.3,
+          "y": 0.5,
+          "scale": 1,
+          "pose": "point",
+          "color": "accent",
+          "label": "बॉस"
+        },
+        {
+          "kind": "figure",
+          "x": 0.7,
+          "y": 0.5,
+          "scale": 1,
+          "pose": "listen",
+          "color": "ink",
+          "label": "आप"
+        },
+        {
+          "kind": "bubble",
+          "x": 0.3,
+          "y": 0.25,
+          "w": 0.4,
+          "h": 0.15,
+          "text": "यह गलत है!",
+          "tail": "down",
+          "color": "accent"
+        }
+      ],
+      "seconds": 2.74
+    },
+    {
+      "id": "02",
+      "type": "svg",
+      "kicker": "प्रतिक्रिया",
+      "title": "प्रशंसा बनाम आलोचना",
+      "subtitle": "गलतियों पर तुरंत ध्यान, अच्छे काम पर चुप्पी",
+      "caption": "असंतुलित प्रतिक्रिया",
+      "narration": "काम अच्छा करो तो चुप। और एक छोटी-सी गलती हो जाए, तो तुरंत बता देता है।",
+      "art": "scale",
+      "labels": [
+        "अच्छा काम",
+        "छोटी गलती"
+      ],
+      "seconds": 7.98
+    },
+    {
+      "id": "03",
+      "type": "card",
+      "kicker": "मानवीय इच्छा",
+      "title": "प्रशंसा की चाह",
+      "subtitle": "हम सब अपनी मेहनत की सराहना चाहते हैं",
+      "caption": "सकारात्मक प्रोत्साहन की जरूरत",
+      "narration": "हम चाहते हैं कि हमारी मेहनत की तारीफ़ हो। कोई कहे— “बहुत अच्छा किया।”",
+      "quote": "“बहुत अच्छा किया।”",
+      "points": [
+        "मेहनत का सम्मान",
+        "काम की सराहना",
+        "सकारात्मक ऊर्जा"
+      ],
+      "seconds": 7.87
+    },
+    {
+      "id": "04",
+      "type": "stick",
+      "kicker": "मन की उलझन",
+      "title": "मेहनत अनदेखी क्यों?",
+      "subtitle": "आलोचना होने पर मन में उठता सवाल",
+      "caption": "निराशा का भाव",
+      "narration": "लेकिन जब वही व्यक्ति हमारी आलोचना करता है, तो मन तुरंत पूछता है— “मेरी इतनी मेहनत किसी को दिखाई क्यों नहीं देती?”",
+      "scene": [
+        {
+          "kind": "figure",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1,
+          "pose": "slump",
+          "color": "muted",
+          "label": "स्वयं"
+        },
+        {
+          "kind": "thought",
+          "x": 0.5,
+          "y": 0.25,
+          "w": 0.44,
+          "h": 0.16,
+          "text": "मेरी मेहनत कहाँ गई?",
+          "tail": "down",
+          "color": "primary"
+        }
+      ],
+      "seconds": 12.88
+    },
+    {
+      "id": "05",
+      "type": "card",
+      "kicker": "बौद्ध दर्शन",
+      "title": "अष्ट लोकधर्म",
+      "subtitle": "बुद्ध द्वारा बताए गए जीवन के सत्य",
+      "caption": "जीवन के आठ नियम",
+      "narration": "बुद्ध ने जीवन में आने वाले आठ उतार-चढ़ाव बताए थे— अष्ट लोकधर्म।",
+      "quote": "जीवन के आठ उतार-चढ़ाव",
+      "points": [
+        "अपरिहार्य सत्य",
+        "मानसिक शांति की कुंजी",
+        "संतुलन का मार्ग"
+      ],
+      "seconds": 7.18
+    },
+    {
+      "id": "06",
+      "type": "mermaid",
+      "kicker": "जीवन के द्वंद्व",
+      "title": "आठ लोकधर्म",
+      "subtitle": "चार विपरीत जोड़े जो जीवन को प्रभावित करते हैं",
+      "caption": "संसार के द्वंद्व",
+      "narration": "लाभ और हानि, यश और अपयश, प्रशंसा और निंदा, सुख और दुःख।",
+      "mermaid": "flowchart TD\n  A[\"अष्ट लोकधर्म\"] --> B[\"लाभ - हानि\"]\n  A --> C[\"यश - अपयश\"]\n  A --> D[\"प्रशंसा - निंदा\"]\n  A --> E[\"सुख - दुःख\"]",
+      "seconds": 6.27
+    },
+    {
+      "id": "07",
+      "type": "svg",
+      "kicker": "जीवन चक्र",
+      "title": "दोनों अपरिहार्य हैं",
+      "subtitle": "प्रशंसा और निंदा दोनों ही जीवन का हिस्सा हैं",
+      "caption": "निरंतर चलने वाला चक्र",
+      "narration": "यानी प्रशंसा मिलेगी, तो निंदा भी मिलेगी।",
+      "art": "cycle",
+      "labels": [
+        "प्रशंसा",
+        "निंदा",
+        "स्वीकार्यता"
+      ],
+      "seconds": 4.56
+    },
+    {
+      "id": "08",
+      "type": "stick",
+      "kicker": "आत्म-मूल्य",
+      "title": "राय से परे मूल्य",
+      "subtitle": "स्थिर मन दूसरों की राय पर निर्भर नहीं रहता",
+      "caption": "आंतरिक शांति",
+      "narration": "जिस दिन आपका मन दोनों को बराबर देखना सीख जाता है, उस दिन दूसरे की राय आपकी कीमत तय करना बंद कर देती है।",
+      "scene": [
+        {
+          "kind": "figure",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1,
+          "pose": "meditate",
+          "color": "primary",
+          "label": "शांत मन"
+        },
+        {
+          "kind": "icon",
+          "x": 0.5,
+          "y": 0.25,
+          "name": "lock",
+          "scale": 1.2,
+          "color": "accent",
+          "label": "सुरक्षित मूल्य"
+        }
+      ],
+      "seconds": 11.74
+    },
+    {
+      "id": "09",
+      "type": "card",
+      "kicker": "सही दृष्टिकोण",
+      "title": "खुद को छोटा मत समझें",
+      "subtitle": "आलोचना से आपका अस्तित्व कम नहीं होता",
+      "caption": "आत्मविश्वास बनाए रखें",
+      "narration": "अगली बार बॉस आपकी गलती निकाले, तो तुरंत खुद को छोटा मत समझिए।",
+      "quote": "आपकी कीमत कम नहीं होती",
+      "points": [
+        "आलोचना सिर्फ काम पर है",
+        "आप पर नहीं",
+        "धैर्य बनाए रखें"
+      ],
+      "seconds": 6.95
+    },
+    {
+      "id": "10",
+      "type": "svg",
+      "kicker": "सुधार का मार्ग",
+      "title": "सीखें और सुधारें",
+      "subtitle": "गलती को सुधारने का अवसर मानें",
+      "caption": "प्रगति की सीढ़ी",
+      "narration": "गलती को देखिए। ज़रूरत हो तो सुधारिए।",
+      "art": "steps",
+      "labels": [
+        "गलती देखना",
+        "सुधार करना",
+        "आगे बढ़ना"
+      ],
+      "seconds": 4.1
+    },
+    {
+      "id": "11",
+      "type": "stick",
+      "kicker": "आंतरिक संवाद",
+      "title": "मन से कहें",
+      "subtitle": "स्वयं को याद दिलाएं",
+      "caption": "सकारात्मक बातचीत",
+      "narration": "लेकिन अपने मन से बस इतना कहिए—",
+      "scene": [
+        {
+          "kind": "figure",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1,
+          "pose": "think",
+          "color": "primary",
+          "label": "स्वयं"
+        },
+        {
+          "kind": "thought",
+          "x": 0.5,
+          "y": 0.25,
+          "w": 0.44,
+          "h": 0.16,
+          "text": "मैं स्थिर हूँ",
+          "tail": "down",
+          "color": "accent"
+        }
+      ],
+      "seconds": 3.42
+    },
+    {
+      "id": "12",
+      "type": "card",
+      "kicker": "परम सत्य",
+      "title": "स्थिर आत्म-मूल्य",
+      "subtitle": "आपकी कीमत बाहरी बातों से तय नहीं होती",
+      "caption": "आत्म-विश्वास",
+      "narration": "“मेरी कीमत उसकी तारीफ़ से नहीं बढ़ती, और उसकी निंदा से घटती भी नहीं।”",
+      "quote": "“मेरी कीमत निंदा से नहीं घटती”",
+      "points": [
+        "तारीफ़ से अहंकार नहीं",
+        "निंदा से निराशा नहीं",
+        "स्थिर स्वभाव"
+      ],
+      "seconds": 7.87
+    },
+    {
+      "id": "13",
+      "type": "mermaid",
+      "kicker": "अंतिम सीख",
+      "title": "मुस्कुराओ और सीखो",
+      "subtitle": "परिस्थितियों के प्रति सही दृष्टिकोण",
+      "caption": "बुद्ध लास्टमाइल",
+      "narration": "प्रशंसा आए तो मुस्कुराओ। निंदा आए तो सीखो। पर अपनी कीमत मत भूलो। — बुद्ध लास्टमाइल",
+      "mermaid": "flowchart LR\n  A[\"परिस्थिति\"] --> B[\"प्रशंसा\"]\n  A --> C[\"निंदा\"]\n  B --> D[\"मुस्कुराओ\"]\n  C --> E[\"सीखो\"]\n  D --> F[\"स्थिर मूल्य\"]\n  E --> F",
+      "seconds": 9.35
+    },
+    {
+      "id": "14",
+      "type": "doodle",
+      "kicker": "परीक्षण",
+      "title": "भारी बोझ, दो दरवाज़े",
+      "subtitle": "एक चुनाव जो रोज़ करना पड़ता है",
+      "caption": "doodle test",
+      "narration": "यह एक परीक्षण फ्रेम है।",
+      "doodle_prompt": "a person with a heavy backpack standing between two doors, the right one glowing",
+      "doodle": [
+        {
+          "kind": "ground",
+          "y": 0.88,
+          "w": 0.92,
+          "color": "line"
+        },
+        {
+          "kind": "prop",
+          "x": 0.18,
+          "y": 0.62,
+          "scale": 1.1,
+          "name": "door",
+          "color": "muted",
+          "fill": "hatch",
+          "label": "पुराना"
+        },
+        {
+          "kind": "prop",
+          "x": 0.82,
+          "y": 0.62,
+          "scale": 1.1,
+          "name": "door",
+          "color": "accent",
+          "glow": true,
+          "label": "नया"
+        },
+        {
+          "kind": "figure",
+          "x": 0.5,
+          "y": 0.62,
+          "scale": 0.9,
+          "pose": "slump",
+          "face": "worry",
+          "prop": "backpack",
+          "color": "primary"
+        },
+        {
+          "kind": "arrow",
+          "from": [
+            0.6,
+            0.52
+          ],
+          "to": [
+            0.72,
+            0.55
+          ],
+          "curve": 0.18,
+          "color": "accent"
+        },
+        {
+          "kind": "bubble",
+          "x": 0.5,
+          "y": 0.16,
+          "w": 0.62,
+          "h": 0.13,
+          "text": "किधर जाऊँ?",
+          "thought": true,
+          "tail": "down",
+          "color": "primary"
+        }
+      ],
+      "seconds": 4.0
+    },
+    {
+      "id": "15",
+      "type": "doodle",
+      "kicker": "स्वैच",
+      "title": "primitive swatch",
+      "caption": "every drawer, every fill",
+      "narration": "x",
+      "doodle_prompt": "a contact sheet of every doodle primitive",
+      "doodle": [
+        {
+          "kind": "shape",
+          "x": 0.2,
+          "y": 0.1,
+          "w": 0.22,
+          "h": 0.09,
+          "name": "rect",
+          "fill": "hatch",
+          "color": "hue1"
+        },
+        {
+          "kind": "shape",
+          "x": 0.5,
+          "y": 0.1,
+          "w": 0.2,
+          "h": 0.09,
+          "name": "ellipse",
+          "fill": "solid",
+          "color": "hue2"
+        },
+        {
+          "kind": "shape",
+          "x": 0.8,
+          "y": 0.1,
+          "w": 0.2,
+          "h": 0.09,
+          "name": "blob",
+          "fill": "cross",
+          "color": "hue3"
+        },
+        {
+          "kind": "shape",
+          "x": 0.2,
+          "y": 0.24,
+          "w": 0.2,
+          "h": 0.09,
+          "name": "triangle",
+          "fill": "scribble",
+          "color": "hue4"
+        },
+        {
+          "kind": "shape",
+          "x": 0.5,
+          "y": 0.24,
+          "w": 0.2,
+          "h": 0.09,
+          "name": "star",
+          "fill": "solid",
+          "color": "hue5"
+        },
+        {
+          "kind": "shape",
+          "x": 0.8,
+          "y": 0.24,
+          "w": 0.2,
+          "h": 0.09,
+          "name": "cloud",
+          "color": "hue6"
+        },
+        {
+          "kind": "path",
+          "points": [
+            [
+              0.08,
+              0.36
+            ],
+            [
+              0.3,
+              0.33
+            ],
+            [
+              0.55,
+              0.39
+            ],
+            [
+              0.92,
+              0.34
+            ]
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "path",
+          "points": [
+            [
+              0.08,
+              0.44
+            ],
+            [
+              0.92,
+              0.44
+            ]
+          ],
+          "wave": 6,
+          "color": "accent"
+        },
+        {
+          "kind": "burst",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.11,
+          "rays": 9,
+          "color": "accent"
+        },
+        {
+          "kind": "face",
+          "x": 0.18,
+          "y": 0.7,
+          "scale": 0.7,
+          "mood": "worry",
+          "color": "primary",
+          "label": "चिंता"
+        },
+        {
+          "kind": "prop",
+          "x": 0.55,
+          "y": 0.7,
+          "scale": 0.7,
+          "name": "backpack",
+          "fill": "hatch",
+          "color": "hue2"
+        },
+        {
+          "kind": "text",
+          "x": 0.5,
+          "y": 0.9,
+          "text": "स्वैच",
+          "size": "md",
+          "color": "muted"
+        }
+      ],
+      "seconds": 4.0
+    }
+  ]
+}

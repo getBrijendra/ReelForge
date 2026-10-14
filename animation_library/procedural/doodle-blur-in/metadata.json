@@ -1,0 +1,12 @@
+{
+  "id": "doodle/blur-in",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "blur-in",
+  "parameters": {
+    "stagger_seconds": 0.14,
+    "entrance_seconds": 0.7
+  },
+  "description": "Each item resolves out of a blur, slightly larger than life - dreamy, a memory."
+}

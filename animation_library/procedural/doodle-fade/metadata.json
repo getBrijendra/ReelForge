@@ -1,0 +1,12 @@
+{
+  "id": "doodle/fade",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "fade",
+  "parameters": {
+    "stagger_seconds": 0.0,
+    "entrance_seconds": 0.6
+  },
+  "description": "Brings the whole sketch up at once - the quietest entrance."
+}

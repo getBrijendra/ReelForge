@@ -1,0 +1,51 @@
+[
+  {
+    "name": "scene-drop",
+    "pattern": "Drop the viewer into one precise moment of their own week in the first line - a time, a screen, a ping - with no setup. The teaching is not mentioned until the scene has run.",
+    "example": "रात 11:40। Laptop बंद कर चुके हैं। और phone पर एक Slack ping…",
+    "best_for": "on-call, late-night work, anxiety, replaying the day",
+    "weight": 3
+  },
+  {
+    "name": "contrarian",
+    "pattern": "Open with a short claim the viewer believes is wrong, then spend the episode proving it. The claim must be true by the end - never a trick.",
+    "example": "Burnout का कारण ज़्यादा काम नहीं है।",
+    "best_for": "burnout, productivity, comparison, career advice",
+    "weight": 3
+  },
+  {
+    "name": "question-to-you",
+    "pattern": "A direct question to the one viewer that they cannot honestly answer 'no' to. Follow it immediately with a second, sharper question.",
+    "example": "आज कितनी बार आपने LinkedIn खोला? और कितनी बार अपने लिए?",
+    "best_for": "comparison, social media, promotion envy, self-doubt",
+    "weight": 2
+  },
+  {
+    "name": "number-stakes",
+    "pattern": "Three or four concrete numbers in the first line that add up to a life, then the one question those numbers raise. Numbers must come from the brief or verified facts, or be plainly illustrative (years, hours), never statistics.",
+    "example": "7 साल। 3 companies। 2 promotions miss। और एक सवाल जो हर रात आता है।",
+    "best_for": "career plateaus, layoffs, mid-career doubt",
+    "weight": 2
+  },
+  {
+    "name": "confession",
+    "pattern": "First-person admission of a small, specific, slightly embarrassing habit the viewer shares. Warm, not self-pitying. Switch to 'आप' by the third line.",
+    "example": "मैं भी 2 बजे रात को Slack refresh करता था। कोई message नहीं होता था। फिर भी।",
+    "best_for": "habits, phone addiction, over-checking, sleep",
+    "weight": 2
+  },
+  {
+    "name": "story-cold-open",
+    "pattern": "Start in the middle of a story about one engineer, named only by role, at the moment things break. The Buddha enters only after the story reaches its worst point.",
+    "example": "उस senior engineer ने PR खोला। 23 comments। और सबसे ऊपर उसके manager का नाम।",
+    "best_for": "code reviews, conflict, failure, ego",
+    "weight": 2
+  },
+  {
+    "name": "ancient-vs-now",
+    "pattern": "One line said or done by the Buddha (from verified facts or a canonical teaching), then a hard cut to a modern office moment that is the same thing. Keep both lines under ten words.",
+    "example": "ढाई हज़ार साल पहले किसी ने Buddha को गालियाँ दीं। आज वही comment आपके PR पर है।",
+    "best_for": "insults, criticism, impermanence, change",
+    "weight": 1
+  }
+]

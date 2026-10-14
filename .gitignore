@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+node_modules/
+
+# local data and outputs
+output/*
+!output/.gitkeep
+logs/
+db/
+bgmusic/
+3D_assets_lib/
+project-*/
+!project-doodletest/
+**/animated_video*.mp4
+**/animated_frames*/
+
+# sound effect library: synth_* is generated and licence-free; your own samples stay local
+sfx/**/*.wav
+sfx/**/*.mp3
+sfx/**/*.ogg
+sfx/**/*.flac
+sfx/**/*.m4a
+!sfx/**/synth_*.wav

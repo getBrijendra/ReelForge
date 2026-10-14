@@ -1,0 +1,10 @@
+Micro enterprises are the quiet engine of the economy. They are the two-person
+workshop on a side street, the single-truck logistics outfit, the studio run out
+of a spare bedroom.
+
+What they lack is not ambition, but leverage. A tool that saves an owner two
+hours a week gives them back a hundred hours a year, and a hundred hours is
+enough to win a new customer, fix a broken process, or simply rest.
+
+That is the whole idea behind this repository: small programs, each one aimed at
+a single stubborn chore.

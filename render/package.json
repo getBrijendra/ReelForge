@@ -1,0 +1,14 @@
+{
+  "name": "diagram-render",
+  "private": true,
+  "type": "module",
+  "description": "Headless-Chromium renderer for make_diagrams.py frames.",
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "gsap": "^3.15.0",
+    "lottie-web": "5.12.2",
+    "mermaid": "^11.4.1",
+    "puppeteer-core": "^23.10.4",
+    "three": "^0.182.0"
+  }
+}

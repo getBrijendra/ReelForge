@@ -1,0 +1,12 @@
+{
+  "id": "doodle/spin-in",
+  "version": "1.0.0",
+  "kind": "procedural",
+  "renderer": "render/render_animated.mjs",
+  "style": "spin-in",
+  "parameters": {
+    "stagger_seconds": 0.12,
+    "entrance_seconds": 0.6
+  },
+  "description": "Spins each item in from small, settling with a slight overshoot."
+}
