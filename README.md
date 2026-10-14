@@ -100,3 +100,7 @@ Large or private local data is kept out of the repository: the 3D model packs
 | `make_upload_artifacts.py`, `playbook.py`, `sanitize_media.py` | Thumbnails, copy and rights |
 | `channel_db.py`, `setup_db.py`, `channels/` | Per-channel SQLite |
 | `studio/` | Streamlit UI |
+
+## License
+
+[MIT](LICENSE)
